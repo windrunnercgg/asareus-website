@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarTech Platform Design & Implementation | Asareus Digital Consulting</title>
+  <meta name="description" content="MarTech platform implementation including DAM, CMS, CDP, and more to achieve your marketing goals.">
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#why-us">Why Us</a></li>
+        <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="service-page-hero">
+    <div class="container">
+      <div class="service-hero-text">
+        <h1>MarTech Platform Design &amp; Implementation</h1>
+        <p class="lead">We implement platforms like Digital Asset Management (DAM), Content Management Systems (CMS), Customer Data Platforms (CDP), and more to achieve your marketing goals. We help you select, configure, and launch the right platforms for your needs.</p>
+      </div>
+      <div class="service-hero-image">
+        <img src="../assets/images/creative2.png" alt="Team implementing marketing technology platform">
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details">
+    <div class="container">
+      <h2>How We Help</h2>
+      <p>The marketing technology landscape includes thousands of platforms and tools, each promising to transform your operations. Choosing the wrong platform can cost years of effort and millions in investment. We cut through the noise to find the right fit for your organization.</p>
+      <p>Our implementation methodology is battle-tested across enterprise deployments. We handle everything from requirements gathering and vendor selection to configuration, integration, training, and launch, ensuring your team is set up for long-term success.</p>
+
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <h3>Digital Asset Management (DAM)</h3>
+          <p>Centralize your creative assets with platforms that streamline production, approval, and distribution workflows.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Content Management Systems (CMS)</h3>
+          <p>Deploy modern CMS solutions that empower marketers to create, manage, and publish content at speed.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Customer Data Platforms (CDP)</h3>
+          <p>Unify your customer data to enable personalized experiences and data-driven marketing decisions.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Platform Integration</h3>
+          <p>Connect your marketing platforms into a cohesive ecosystem with seamless data flows and automated workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to upgrade your marketing technology?</h2>
+      <p>Let's find and implement the platforms that will power your growth.</p>
+      <a href="../index.html#contact" class="btn btn-primary">Get in Touch</a>
+      <br>
+      <a href="../index.html#services" class="service-back">&larr; View All Services</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="footer-logo">
+      <p>&copy; 2025 Asareus Digital Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+  </script>
+
+</body>
+</html>

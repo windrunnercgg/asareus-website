@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eCommerce | Asareus Digital Consulting</title>
+  <meta name="description" content="eCommerce solutions specializing in Adobe Commerce, SAP Commerce Cloud, and Shopify for seamless online shopping experiences.">
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#why-us">Why Us</a></li>
+        <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="service-page-hero">
+    <div class="container">
+      <div class="service-hero-text">
+        <h1>eCommerce</h1>
+        <p class="lead">Specializing in platforms like Adobe Commerce, SAP Commerce Cloud, and Shopify, we help you create seamless online shopping experiences that delight customers and drive revenue growth.</p>
+      </div>
+      <div class="service-hero-image">
+        <img src="../assets/images/bg-contact.png" alt="Modern business environment">
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details">
+    <div class="container">
+      <h2>How We Help</h2>
+      <p>The online shopping experience is often the most critical touchpoint between your brand and your customers. We help you design and build eCommerce solutions that combine compelling user experiences with robust, scalable technology.</p>
+      <p>Whether you're launching a new online store, migrating to a modern platform, or optimizing an existing experience, our team brings deep expertise across the leading eCommerce platforms to deliver results that impact your bottom line.</p>
+
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <h3>Adobe Commerce (Magento)</h3>
+          <p>Build powerful, customizable storefronts for complex B2B and B2C commerce needs with Adobe's enterprise platform.</p>
+        </div>
+        <div class="capability-card">
+          <h3>SAP Commerce Cloud</h3>
+          <p>Implement scalable commerce solutions that integrate with your SAP ecosystem for unified business operations.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Shopify & Shopify Plus</h3>
+          <p>Launch fast, beautiful online stores on the platform that powers millions of brands worldwide.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Conversion Optimization</h3>
+          <p>Improve checkout flows, product discovery, and user experience to maximize revenue from your existing traffic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to grow your online business?</h2>
+      <p>Let's build a shopping experience your customers will love.</p>
+      <a href="../index.html#contact" class="btn btn-primary">Get in Touch</a>
+      <br>
+      <a href="../index.html#services" class="service-back">&larr; View All Services</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="footer-logo">
+      <p>&copy; 2025 Asareus Digital Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+  </script>
+
+</body>
+</html>

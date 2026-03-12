@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics | Asareus Digital Consulting</title>
+  <meta name="description" content="Advanced analytics solutions to monitor and optimize your marketing efforts across all channels effectively.">
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#why-us">Why Us</a></li>
+        <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="service-page-hero">
+    <div class="container">
+      <div class="service-hero-text">
+        <h1>Analytics</h1>
+        <p class="lead">Our advanced analytics solutions empower you to monitor and optimize your marketing efforts across all channels effectively. We turn raw data into clear insights that drive smarter decisions and better results.</p>
+      </div>
+      <div class="service-hero-image">
+        <img src="../assets/images/bg-about.png" alt="Team analyzing marketing data together">
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details">
+    <div class="container">
+      <h2>How We Help</h2>
+      <p>In an era of multichannel marketing, understanding what's working and what isn't is essential. We help you build analytics capabilities that go beyond vanity metrics to deliver actionable insights that directly impact your bottom line.</p>
+      <p>From implementing tracking and measurement frameworks to building custom dashboards and attribution models, we ensure you have the visibility you need to optimize every dollar of your marketing spend.</p>
+
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <h3>Measurement Frameworks</h3>
+          <p>Define KPIs and build tracking systems that capture the metrics that matter most to your business goals.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Dashboard & Reporting</h3>
+          <p>Create real-time dashboards that give stakeholders at every level the visibility they need to make informed decisions.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Attribution Modeling</h3>
+          <p>Understand the true impact of each marketing touchpoint with multi-touch attribution that reveals what drives conversions.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Performance Optimization</h3>
+          <p>Use data-driven insights to continuously test, learn, and improve your marketing performance across channels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to make data-driven marketing decisions?</h2>
+      <p>Let's build the analytics foundation your marketing team needs.</p>
+      <a href="../index.html#contact" class="btn btn-primary">Get in Touch</a>
+      <br>
+      <a href="../index.html#services" class="service-back">&larr; View All Services</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="footer-logo">
+      <p>&copy; 2025 Asareus Digital Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategic Digital Consulting | Asareus Digital Consulting</title>
+  <meta name="description" content="Strategic digital consulting to help you plan, optimize your budget, and select the right tools and partners for marketing success.">
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#why-us">Why Us</a></li>
+        <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="service-page-hero">
+    <div class="container">
+      <div class="service-hero-text">
+        <h1>Strategic Digital Consulting</h1>
+        <p class="lead">We help you plan strategically to achieve your digital marketing goals, optimize your budget, and select the right tools and partners for success. Our consultants bring big five rigor to every engagement, ensuring your strategy is grounded in data and aligned with your business objectives.</p>
+      </div>
+      <div class="service-hero-image">
+        <img src="../assets/images/bg-whyus.png" alt="Strategic consulting professionals in discussion">
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details">
+    <div class="container">
+      <h2>How We Help</h2>
+      <p>In today's rapidly evolving digital landscape, having a clear and actionable strategy is the difference between thriving and merely surviving. We work closely with your leadership team to assess your current digital maturity, identify gaps, and build a roadmap that drives measurable results.</p>
+      <p>From competitive analysis and market positioning to channel strategy and budget allocation, we provide the strategic framework your organization needs to make confident, informed decisions.</p>
+
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <h3>Digital Maturity Assessment</h3>
+          <p>Evaluate your current capabilities across technology, process, and people to identify opportunities for growth.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Channel Strategy</h3>
+          <p>Determine the optimal mix of paid, owned, and earned media to maximize ROI across your marketing efforts.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Budget Optimization</h3>
+          <p>Allocate your marketing spend effectively with data-driven recommendations tailored to your business goals.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Vendor & Tool Selection</h3>
+          <p>Navigate the complex MarTech landscape with unbiased guidance on the right platforms and partners for your needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to build your digital strategy?</h2>
+      <p>Let's create a roadmap that drives real results for your business.</p>
+      <a href="../index.html#contact" class="btn btn-primary">Get in Touch</a>
+      <br>
+      <a href="../index.html#services" class="service-back">&larr; View All Services</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="footer-logo">
+      <p>&copy; 2025 Asareus Digital Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+  </script>
+
+</body>
+</html>

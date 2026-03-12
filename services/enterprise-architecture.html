@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Marketing Enterprise Architecture | Asareus Digital Consulting</title>
+  <meta name="description" content="Enterprise architecture design and review for digital marketing, including information, platform, security, and operational frameworks.">
+  <link rel="icon" type="image/png" href="../assets/images/logo.png">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#why-us">Why Us</a></li>
+        <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="service-page-hero">
+    <div class="container">
+      <div class="service-hero-text">
+        <h1>Digital Marketing Enterprise Architecture</h1>
+        <p class="lead">We design and review enterprise architectures, including information, platform, security, and operational frameworks, to ensure seamless performance across your digital marketing ecosystem.</p>
+      </div>
+      <div class="service-hero-image">
+        <img src="../assets/images/bg-services.png" alt="Digital technology platforms and frameworks">
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details">
+    <div class="container">
+      <h2>How We Help</h2>
+      <p>As marketing technology stacks grow more complex, having a well-designed enterprise architecture becomes critical. We help you create a cohesive blueprint that connects your marketing platforms, data flows, and operational processes into a unified system.</p>
+      <p>Whether you're consolidating legacy systems, planning a platform migration, or building from scratch, our architects ensure every component works together to support your marketing goals efficiently and securely.</p>
+
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <h3>Platform Architecture</h3>
+          <p>Design the technical foundation that connects your CMS, DAM, CDP, analytics, and other marketing platforms.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Information Architecture</h3>
+          <p>Structure how data flows between systems to ensure consistency, accessibility, and real-time availability.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Security Frameworks</h3>
+          <p>Implement security best practices across your marketing infrastructure to protect customer data and brand integrity.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Operational Design</h3>
+          <p>Define processes, workflows, and team structures that enable efficient operation and maintenance of your marketing systems.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="container">
+      <h2>Ready to architect your marketing future?</h2>
+      <p>Let's design systems that scale with your ambitions.</p>
+      <a href="../index.html#contact" class="btn btn-primary">Get in Touch</a>
+      <br>
+      <a href="../index.html#services" class="service-back">&larr; View All Services</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <img src="../assets/images/logo.png" alt="Asareus Digital Consulting" class="footer-logo">
+      <p>&copy; 2025 Asareus Digital Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => { navLinks.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+  </script>
+
+</body>
+</html>
